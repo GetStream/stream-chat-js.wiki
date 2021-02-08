@@ -19,4 +19,10 @@ if (channels.length === 1) {
 
 `client.setUser` has been deprecated, so please use `client.connectUser` instead.
 
+### Whats the difference between `new StreamChat('api_key')` and `StreamChat.getInstance('api_key')`?
+
+`new StreamChat('api_key')` always returns a new instance of chat client, while `StreamChat.getInstance('api_key')` gives you a singleton instance of the client. We HIGHLY RECOMMEND you to use singleton instance to avoid creating multiple instances websocket connections, which in turn increases your monthly active users, and that affects your billing amount. Especially with react hooks, its quite easy to fall into these issues
+
+Please check our [best practices guide](https://getstream.io/chat/docs/javascript/instantiating_the_client/?language=js) for details.
+
 -- more things coming
