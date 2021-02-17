@@ -13,11 +13,15 @@ if (channels.length === 1) {
 }
 ```
 
+---
+
 ### Whats the difference between "client.connectUser" and "client.setUser"?
 
 `client.setUser` is a deprecated version of `client.connectUser` or setUser is precursor of connectUser. This change was introduced in [2.10.0](https://github.com/GetStream/stream-chat-js/blob/master/CHANGELOG.md#december-21-2020---2100) since connectUser better defines the job of this function.
 
 `client.setUser` has been deprecated, so please use `client.connectUser` instead.
+
+---
 
 ### Whats the difference between "new StreamChat('api_key')" and "StreamChat.getInstance('api_key')"?
 
@@ -25,15 +29,63 @@ if (channels.length === 1) {
 
 Please check our [best practices guide](https://getstream.io/chat/docs/javascript/instantiating_the_client/?language=js) for details.
 
+---
+
 ### How to check if channel is being watched?
 
 ```js
 const isActive = channel.initialized;
 ```
 
+---
+
 ### How to increase timeout on API calls?
 
 ```js
 const client = StreamChat.getInstance('apiKey', { timeout: 10000 }); // default is 3000 ms
 ```
+
+### How to query all the messages, where user is mentioned?
+
+```js
+// Search in all channels
+const res = await chatClient?.search(
+  {
+      type: 'messaging'
+  },
+  {
+    'mentioned_users.id': {
+      $contains: 'vishal' || '',
+  },
+  {
+      limit: 20,
+      offset: 0,
+  },
+);
+
+console.log(res.results); // array of messages
+
+// Search in all channels, where user is member
+const res = await chatClient?.search(
+  {
+      members: {
+        $in: ['vishal' || null],
+      },
+  },
+  {
+    'mentioned_users.id': {
+      $contains: 'vishal' || '',
+  },
+  {
+      limit: 20,
+      offset: 0,
+  },
+);
+
+console.log(res.results); // array of messages
+```
+
+---
+
+
 -- more things coming
