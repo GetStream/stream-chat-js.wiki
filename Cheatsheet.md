@@ -13,13 +13,13 @@ if (channels.length === 1) {
 }
 ```
 
-### Whats the difference between `client.connectUser` and `client.setUser`?
+### Whats the difference between "client.connectUser" and "client.setUser"?
 
 `client.setUser` is a deprecated version of `client.connectUser` or setUser is precursor of connectUser. This change was introduced in [2.10.0](https://github.com/GetStream/stream-chat-js/blob/master/CHANGELOG.md#december-21-2020---2100) since connectUser better defines the job of this function.
 
 `client.setUser` has been deprecated, so please use `client.connectUser` instead.
 
-### Whats the difference between `new StreamChat('api_key')` and `StreamChat.getInstance('api_key')`?
+### Whats the difference between "new StreamChat('api_key')" and "StreamChat.getInstance('api_key')"?
 
 `new StreamChat('api_key')` always returns a new instance of chat client, while `StreamChat.getInstance('api_key')` gives you a singleton instance of the client. We HIGHLY RECOMMEND you to use singleton instance to avoid creating multiple instances websocket connections, which in turn increases your monthly active users, and that affects your billing amount. Especially with react hooks, its quite easy to fall into these issues
 
