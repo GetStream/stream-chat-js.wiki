@@ -25,4 +25,15 @@ if (channels.length === 1) {
 
 Please check our [best practices guide](https://getstream.io/chat/docs/javascript/instantiating_the_client/?language=js) for details.
 
+### How to check if channel is being watched?
+
+```js
+const isActive = channel.initialized;
+```
+
+### How to increase timeout on API calls?
+
+```js
+const client = StreamChat.getInstance('apiKey', { timeout: 10000 }); // default is 3000 ms
+```
 -- more things coming
