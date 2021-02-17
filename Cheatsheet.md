@@ -87,5 +87,27 @@ console.log(res.results); // array of messages
 
 ---
 
+### How to get total unread count? And keep it updated within app?
+
+To get number of unread channels, on load:
+
+```js
+const user = await client.connectUser({ id: 'myid' }, token);
+// response.me.total_unread_count is the total unread count
+// response.me.unread_channels is the count of channels with unread messages
+```
+
+
+To keep track of count:
+```js
+client.on((event) => {
+  if (event.total_unread_count !== undefined) {
+      console.log(event.total_unread_count);
+  }
+  if (event.unread_channels !== undefined) {
+      console.log(event.unread_channels);
+  }
+});
+```
 
 -- more things coming
