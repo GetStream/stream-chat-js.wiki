@@ -1,3 +1,13 @@
+## Appendix
+
+- [How to check if distinct channel exist between two or more (fixed number) of users](#how-to-check-if-distinct-channel-exist-between-two-or-more-fixed-number-of-users)
+- [Whats the difference between "client.connectUser" and "client.setUser"?](#whats-the-difference-between-clientconnectuser-and-clientsetuser)
+- [Whats the difference between "new StreamChat('api_key')" and "StreamChat.getInstance('api_key')"?](#whats-the-difference-between-new-streamchatapi_key-and-streamchatgetinstanceapi_key)
+- [How to check if channel is being watched?](how-to-check-if-channel-is-being-watched)
+- [How to increase timeout on API calls?](#how-to-increase-timeout-on-api-calls)
+- [How to query all the messages, where user is mentioned?](#how-to-query-all-the-messages-where-user-is-mentioned)
+- [How to get total unread count? And keep it updated within app?](#how-to-get-total-unread-count-and-keep-it-updated-within-app)
+
 ### How to check if distinct channel exist between two or more (fixed number) of users
 
 ```js
