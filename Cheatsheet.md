@@ -8,6 +8,8 @@
 - [How to query all the messages, where user is mentioned?](#how-to-query-all-the-messages-where-user-is-mentioned)
 - [How to get total unread count? And keep it updated within app?](#how-to-get-total-unread-count-and-keep-it-updated-within-app)
 - [What are "connect events"? Toggle you see on dashboard]()
+- [How to query all the channels where I am invited and didn't accept yet](#how-to-query-all-the-channels-where-i-am-invited-and-didnt-accept-yet)
+
 ### How to check if distinct channel exist between two or more (fixed number) of users
 
 ```js
@@ -129,4 +131,10 @@ Connect events are related to
 - changes to user's online status
   - `user.presence.changed`
 
+### How to query all the channels where I am invited and didn't accept yet
+
+```js
+await chatClient.queryChannels({
+  invite:pending
+})
 -- more things coming
