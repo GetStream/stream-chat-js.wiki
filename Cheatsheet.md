@@ -7,7 +7,7 @@
 - [How to increase timeout on API calls?](#how-to-increase-timeout-on-api-calls)
 - [How to query all the messages, where user is mentioned?](#how-to-query-all-the-messages-where-user-is-mentioned)
 - [How to get total unread count? And keep it updated within app?](#how-to-get-total-unread-count-and-keep-it-updated-within-app)
-
+- [What are "connect events"? Toggle you see on dashboard]()
 ### How to check if distinct channel exist between two or more (fixed number) of users
 
 ```js
@@ -119,5 +119,14 @@ client.on((event) => {
   }
 });
 ```
+
+### What are "connect events"? Toggle you see on dashboard
+
+Connect events are related to
+- user watching a channel
+  - `user.watching.start`
+  - `user.watching.stop`
+- changes to user's online status
+  - `user.presence.changed`
 
 -- more things coming
