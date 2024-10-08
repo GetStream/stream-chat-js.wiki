@@ -138,6 +138,7 @@ Connect events are related to
 await chatClient.queryChannels({
   invite:pending
 })
+```
 
 ### How to run moderation for messages sent server-side
 
