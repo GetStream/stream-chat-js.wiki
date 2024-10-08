@@ -9,7 +9,7 @@
 - [How to get total unread count? And keep it updated within app?](#how-to-get-total-unread-count-and-keep-it-updated-within-app)
 - [What are "connect events"? Toggle you see on dashboard](#what-are-connect-events-toggle-you-see-on-dashboard)
 - [How to query all the channels where I am invited and didn't accept yet](#how-to-query-all-the-channels-where-i-am-invited-and-didnt-accept-yet)
-- [How to run moderation for messages sent server-side]
+- [How to run moderation for messages sent server-side](#how-to-query-all-the-channels-where-i-am-invited-and-didnt-accept-yet)
 
 ### How to check if distinct channel exist between two or more (fixed number) of users
 
